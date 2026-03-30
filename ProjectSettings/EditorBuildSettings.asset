@@ -20,6 +20,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/MiniGames/Pacemog.unity
     guid: 35552467345d29c44ba75c6dc94e5982
+  - enabled: 1
+    path: Assets/_Project/Scenes/MiniGames/SocialCues.unity
+    guid: 3cb9d8f00f0ca59469726f090045bfa7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 144760e119197514ea0f80b528f7bf12, type: 3}
   m_UseUCBPForAssetBundles: 0

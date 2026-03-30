@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6ceed11ec085c74b8236c088edf7a4b, type: 3}
+  m_Name: ColourMixerConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DisOriented.Minigames.SocialCues.ColourMixerConfig
+  encounters:
+  - characterName: Test1
+    characterId: test_1
+    portrait: {fileID: 21300000, guid: eff71e8b13e09a84bab6bf0e0c0d4e84, type: 3}
+    personalColour: {r: 1, g: 0.07843138, b: 0.5764706, a: 1}
+    hintDialogue: My favourite movie is the barbie movie
+    targetColour: {r: 1, g: 0.4117647, b: 0.7058824, a: 1}
+    perfectReaction: Oh my god, you're one of the girls
+    goodReaction: Yeah, you kinda get it
+    okReaction: Hmm yeah......i think you're close
+    poorReaction: Noo....i dont think youve seen the movie
+  - characterName: Test2
+    characterId: test_2
+    portrait: {fileID: 21300000, guid: 3e6b376f0cc009f408eb8d12c6a36592, type: 3}
+    personalColour: {r: 0, g: 0.8078432, b: 0.8196079, a: 1}
+    hintDialogue: Dude, you know the colour of the ocean ? like its got this natural
+      glow to it man, its not quite blue its not quite green its this beautiful mix
+    targetColour: {r: 0.4, g: 0.8039216, b: 0.6666667, a: 1}
+    perfectReaction: Yaw man, right on, you're cool you know
+    goodReaction: oh yeah, thats kinda what i was thinking
+    okReaction: huh....yeah its a bit different where im from
+    poorReaction: 'Nah man, have you seen an ocean before ? '
+  - characterName: Test3
+    characterId: test_3
+    portrait: {fileID: 21300000, guid: 4843e30419ee1a042bf712a563a59675, type: 3}
+    personalColour: {r: 0.8627452, g: 0.07843138, b: 0.2352941, a: 1}
+    hintDialogue: Im an early riser bro, im sunrisemaxxing, you ever seen the early
+      morning sky bro ? Its like warm, and the sun looks like a giant glowing fruit
+      man
+    targetColour: {r: 1, g: 0.36078432, b: 0, a: 1}
+    perfectReaction: Oh shit man, thats exactly what i was thinking
+    goodReaction: yeah man, early worm never gets eaten by the bird you know
+    okReaction: uh maybe you should sunmaxx like me, this is kinda basic
+    poorReaction: dude......youve never seen the sun
+  - characterName: Test4
+    characterId: test_4
+    portrait: {fileID: 21300000, guid: 3144c60cec0e2bb4b8230dfd71b7ee30, type: 3}
+    personalColour: {r: 0.3137255, g: 0.62352943, b: 0.2627451, a: 0}
+    hintDialogue: 'Yeah, im a granola girl, i love nature, i love being outside,
+      i love the colour of the fresh spring grass....... '
+    targetColour: {r: 0, g: 0.3921569, b: 0, a: 1}
+    perfectReaction: Yeah ! i do  like st pattys day..... howd you guess that ?
+    goodReaction: I mean youve seen a tree before
+    okReaction: uhhhh I dunno if thats what grass looks like
+    poorReaction: Bro please touch grass....I dont think youve ever seen the outside
+  startingPalette:
+  - {r: 1, g: 0.6, b: 0.2, a: 1}
+  - {r: 0.9, g: 0.75, b: 0.3, a: 1}
+  - {r: 0.85, g: 0.4, b: 0.15, a: 1}
+  comfortDuration: 20
+  autoSubmitOnTimeout: 1
+  perfectMatchThreshold: 0.15
+  goodMatchThreshold: 0.4
+  okMatchThreshold: 0.7
+  paletteBlendStrength: 0.3
+  perfectMatchPoints: 100
+  goodMatchPoints: 70
+  okMatchPoints: 40
+  poorMatchPoints: 10
+  baseMoodReward: 10
+  moodPerHundredPoints: 3
+  baseSwagReward: 5
+  swagPerHundredPoints: 4
+  defaultR: 0.5
+  defaultG: 0.5
+  defaultB: 0.5
