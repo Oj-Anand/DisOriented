@@ -27,7 +27,8 @@ namespace DisOriented.Narrative
         [SerializeField] private float fadeInDuration = 0.3f;
 
         private bool _textFullyRevealed;
-
+        private float _inputLockUntil = 0f;
+        private bool _isPresenting = false;  
         private void Awake()
         {
             dialoguePanel.SetActive(false);
@@ -65,9 +66,13 @@ namespace DisOriented.Narrative
         {
             //Click or Space to advance - also skips the animation
             if (!DialogueManager.Instance?.IsActive ?? true) return;
+            if(!_isPresenting) return; 
+            if (Time.unscaledTime < _inputLockUntil) return;
 
-            if (Mouse.current.rightButton.isPressed || Keyboard.current.spaceKey.wasPressedThisFrame)
+            if (Mouse.current.leftButton.wasPressedThisFrame || Keyboard.current.spaceKey.wasPressedThisFrame)
             {
+                Debug.Log($"[DialogueUI] Input detected. typewriter.IsRevealing={typewriter.IsRevealing}, _textFullyRevealed={_textFullyRevealed}, _inputLockUntil={_inputLockUntil}, Time.unscaledTime={Time.unscaledTime}");
+
                 if (typewriter.IsRevealing)
                 {
                     typewriter.SkipToEnd();
@@ -82,6 +87,9 @@ namespace DisOriented.Narrative
         //============= EVENT HANDLES ===============
         private void HandleLine(DialogueLineEvent e)
         {
+            
+            Debug.Log($"[DialogueUI] HandleLine: type='{e.NodeType}', textFullyRevealed before reset={_textFullyRevealed}, text='{e.Text.Substring(0, Mathf.Min(30, e.Text.Length))}'");
+
             //Route different node types to different presenters
             if (e.NodeType == "cinematic")
             {
@@ -91,9 +99,11 @@ namespace DisOriented.Narrative
             if (e.NodeType == "phone_message" || e.NodeType == "phone_reply")
             {
                 //Phone nodes handled by PhoneMessageUI
+                _isPresenting = false;
                 return;
             }
 
+            _isPresenting = true;
             ShowDialoguePanel();
             choicePresenter.Hide();
 
@@ -107,20 +117,32 @@ namespace DisOriented.Narrative
                 portraitImage.enabled = character.portrait != null;
                 dialogueText.color = character.textColor;
             }
-            else if (e.NodeType == "narration")
+            else if (e.NodeType == "narration" || e.NodeType == "transition")
             {
                 nameLabel.text = "";
                 portraitImage.enabled = false;
                 dialogueText.color = Color.white;
+                dialogueText.fontStyle = FontStyles.Italic;
+
             }
 
             //Start typewriter
             _textFullyRevealed = false;
+            _inputLockUntil = Time.unscaledTime + 0.25f;
             if (continuePrompt != null) continuePrompt.SetActive(false);
             typewriter.Play(e.Text);
         }
         private void HandleChoice(DialogueChoiceEvent e)
         {
+            // Phone-type choices are handled by PhoneMessageUI, not here
+            if (e.Node.type == "phone_message" || e.Node.type == "phone_reply")
+            {
+                _isPresenting = false;
+                return;
+            }
+            
+
+            _isPresenting = true;
             ShowDialoguePanel();
 
             //Show the choice prompt text
@@ -141,6 +163,7 @@ namespace DisOriented.Narrative
 
         private void HandleEnded(DialogueEndedEvent e)
         {
+            _isPresenting = false;
             HideDialoguePanel();
         }
 

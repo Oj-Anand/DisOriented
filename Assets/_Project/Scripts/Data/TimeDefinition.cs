@@ -13,6 +13,7 @@ namespace DisOriented.Data
         [Tooltip("Display names for each day, index 0 = day 1")]
         public string[] dayNames = new string[]
         {
+            "Arrival",
             "Monday", "Tuesday", "Wednesday", "Thursday",
             "Friday", "Saturday", "Sunday", "Monday", "Tuesday"
 
@@ -34,7 +35,7 @@ namespace DisOriented.Data
         ///</summary>
         public string GetDayName(int dayNumber)
         {
-            int index = dayNumber - 1; 
+            int index = dayNumber; 
             if(index >= 0 && index < dayNames.Length) return dayNames[index];
             return $"Day {dayNumber}";
         }

@@ -1,0 +1,41 @@
+{
+  "conversationId": "afternoon_free",
+  "nodes": [
+    {
+      "id": "start",
+      "type": "transition",
+      "text": "Back in the room. Still light out.",
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "type": "transition",
+      "text": "You never replied to Addy last night. Your phone is quiet.",
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "type": "transition",
+      "text": "You could just... stay in. Unpack. Nap. Nobody would notice.",
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "type": "transition",
+      "text": "A few hours pass. The light through the window turns gold, then orange, then not-quite-dark.",
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "type": "transition",
+      "text": "8pm. You can hear voices in the lounge. Laughter.",
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "type": "transition",
+      "text": "You could just... walk past. Say hi. Pretend you didn't see his text.",
+      "next": null
+    }
+  ]
+}

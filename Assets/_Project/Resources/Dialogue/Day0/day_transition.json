@@ -1,0 +1,11 @@
+{
+  "conversationId": "day_transition",
+  "nodes": [
+    {
+      "id": "start",
+      "type": "transition",
+      "text": "The crinkly mattress and wafer thin pillow do not discourage you....You drift off before you even mean to.... Zzzz Zzzzz Zzzzz",
+      "next": null
+    }
+  ]
+}

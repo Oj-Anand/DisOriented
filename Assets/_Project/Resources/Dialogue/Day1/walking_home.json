@@ -1,0 +1,17 @@
+{
+  "conversationId": "walking_home",
+  "nodes": [
+    {
+      "id": "start",
+      "type": "transition",
+      "text": "Class is over. Your brain feels like a wet sponge.",
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "type": "transition",
+      "text": "Long walk back. Sun's weird up here. Is this what 4pm looks like now.",
+      "next": null
+    }
+  ]
+}

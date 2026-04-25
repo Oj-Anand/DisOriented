@@ -59,8 +59,8 @@ namespace DisOriented.Core
         ///<summary>Reset time to D1, Morning</summary>
         public void ResetToStart()
         {
-            _currentDay = 1;
-            _currentPhase = TimePhase.Morning; 
+            _currentDay = 0;
+            _currentPhase = TimePhase.Night; 
             _weekComplete = false;
             _timeSlotIndex = 0;
         }

@@ -1,0 +1,17 @@
+{
+  "conversationId": "cab_voiceover",
+  "nodes": [
+    {
+      "id": "start",
+      "type": "transition",
+      "text": "Hi mumma... haan, just landed. Haan, all safe, all good.",
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "type": "transition",
+      "text": "Aap so jao. I'm on data... main hostel se wifi lekar aapko update karta hun.",
+      "next": null
+    }
+  ]
+}

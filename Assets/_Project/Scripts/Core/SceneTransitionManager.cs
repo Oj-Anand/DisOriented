@@ -88,6 +88,38 @@ namespace DisOriented.Core
             StartCoroutine(FadeActionCoroutine(midAction, onComplete));
         }
 
+        ///<summary>
+        /// Fades to black and holds — screen stays black until FadeFromBlack() is called.
+        /// Releases the transitioning lock after fade so callers can chain other transitions.
+        ///</summary>
+        public void FadeToBlack(Action onComplete = null)
+        {
+            if (_isTransitioning) return;
+            StartCoroutine(FadeToBlackCoroutine(onComplete));
+        }
+
+        ///<summary>Fades back in from black. Call after FadeToBlack() when ready.</summary>
+        public void FadeFromBlack(Action onComplete = null)
+        {
+            StartCoroutine(FadeFromBlackCoroutine(onComplete));
+        }
+
+        private IEnumerator FadeToBlackCoroutine(Action onComplete)
+        {
+            _isTransitioning = true;
+            yield return FadeOut();
+            _isTransitioning = false; // release lock so LoadScene can proceed while black
+            onComplete?.Invoke();
+        }
+
+        private IEnumerator FadeFromBlackCoroutine(Action onComplete)
+        {
+            _isTransitioning = true;
+            yield return FadeIn();
+            _isTransitioning = false;
+            onComplete?.Invoke();
+        }
+
         //########################
         //       COROUTINES
         //########################

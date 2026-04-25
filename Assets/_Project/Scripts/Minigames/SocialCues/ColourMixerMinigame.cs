@@ -45,7 +45,7 @@ namespace DisOriented.Minigames.SocialCues
             //Build result data
             var result = BuildResult();
             result.ApplyRewards();
-            TimeManager.Instance?.AdvanceTime();
+            //TimeManager.Instance?.AdvanceTime();
             RoomController.LastMinigameResult = result;
 
             //Transition back to room
@@ -64,7 +64,7 @@ namespace DisOriented.Minigames.SocialCues
 
             var result = new MinigameResultData
             {
-                MinigameName = "Colour Mixer",
+                MinigameName = "SocialCues",
                 Succeeded = true, //no fail state
                 ScorePercentage = avgSimilarity,
                 StarsEarned = score >= 300 ? 3 : score >= 200 ? 2 : score >= 100 ? 1 : 0,

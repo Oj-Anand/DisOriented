@@ -1,0 +1,119 @@
+{
+  "conversationId": "phone_day0",
+  "nodes": [
+    {
+      "id": "mom1",
+      "type": "phone_message",
+      "speaker": "mom",
+      "text": "Puttar ji? Settle ho gaye?",
+      "next": "mom2"
+    },
+    {
+      "id": "mom2",
+      "type": "phone_message",
+      "speaker": "mom",
+      "text": "Get tons of rest tonight, remember what you're there to do! Study hard!!",
+      "next": "mom3"
+    },
+    {
+      "id": "mom3",
+      "type": "phone_message",
+      "speaker": "mom",
+      "text": "And don't spend too much money beta 🙏",
+      "next": "addy1"
+    },
+    {
+      "id": "addy1",
+      "type": "phone_message",
+      "speaker": "addy",
+      "text": "YOOO!! u reached??",
+      "next": "addy2"
+    },
+    {
+      "id": "addy2",
+      "type": "phone_message",
+      "speaker": "addy",
+      "text": "floor hangout tonight 8pm in the lounge bro, pull up??",
+      "next": "addy3"
+    },
+    {
+      "id": "addy3",
+      "type": "phone_message",
+      "speaker": "addy",
+      "text": "ill introduce u to everyone. dress decent pls dont be lame 😭",
+      "next": "mandy1"
+    },
+    {
+      "id": "mandy1",
+      "type": "phone_message",
+      "speaker": "mandy",
+      "text": "Hiiii 🌼",
+      "next": "mandy2"
+    },
+    {
+      "id": "mandy2",
+      "type": "phone_message",
+      "speaker": "mandy",
+      "text": "just saw ur flight landed. get tons of rest dude, ull need it.",
+      "next": "mandy3"
+    },
+    {
+      "id": "mandy3",
+      "type": "phone_message",
+      "speaker": "mandy",
+      "text": "ur always so bright. trust yourself, be kind to yourself, and enjoy. call me if u need me :D",
+      "next": "internal_tired"
+    },
+    {
+    "id": "internal_tired",     
+    "type": "transition",
+    "text": "Too tired to reply to everyone.....ill have to pick 2",
+    "next": "choice_prompt"
+    },
+    {
+      "id": "choice_prompt",
+      "type": "phone_message",
+      "speaker": "rahul",
+      "text": "",
+      "choices": [
+        {
+          "text": "Reply to Mom",
+          "nextId": "reply_mom",
+          "tag": "replied_to_mom"
+        },
+        {
+          "text": "Reply to Addy",
+          "nextId": "reply_addy",
+          "tag": "replied_to_friend"
+        },
+        {
+          "text": "Reply to Mandy",
+          "nextId": "reply_mandy",
+          "tag": "replied_to_sister"
+        }
+      ],
+      "maxChoices": 2
+    },
+    {
+      "id": "reply_mom",
+      "type": "phone_reply",
+      "speaker": "rahul",
+      "text": "haan mumma, sab theek hai. mai kal call karunga, so jao.",
+      "next": null
+    },
+    {
+      "id": "reply_addy",
+      "type": "phone_reply",
+      "speaker": "rahul",
+      "text": "Bet. pull up at 8.",
+      "next": null
+    },
+    {
+      "id": "reply_mandy",
+      "type": "phone_reply",
+      "speaker": "rahul",
+      "text": "thank u didi. means a lot 🤍",
+      "next": null
+    }
+  ]
+}

@@ -12,4 +12,74 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cefb5da383c3cf348ab353218cbd90c4, type: 3}
   m_Name: CharacterDatabase
   m_EditorClassIdentifier: Assembly-CSharp::DisOriented.Narrative.Core.CharacterDatabase
-  characters: []
+  characters:
+  - speakerId: mom
+    displayName: Mom
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0
+  - speakerId: rahul
+    displayName: Rahul
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0
+  - speakerId: mandy
+    displayName: Mandy
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0
+  - speakerId: addy
+    displayName: Addy
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0
+  - speakerId: dad
+    displayName: Dad
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0
+  - speakerId: madison
+    displayName: Madison
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0
+  - speakerId: michael
+    displayName: Michael
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0
+  - speakerId: max
+    displayName: Max
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0
+  - speakerId: quinn
+    displayName: Quinn
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0
+  - speakerId: professor
+    displayName: Professor
+    portrait: {fileID: 0}
+    textColor: {r: 0, g: 0, b: 0, a: 0}
+    nameColor: {r: 0, g: 0, b: 0, a: 0}
+    voicePitch: 0
+    voiceSpeed: 0

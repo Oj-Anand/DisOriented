@@ -1,0 +1,33 @@
+{
+  "conversationId": "airport_arrival",
+  "nodes": [
+    {
+      "id": "start",
+      "type": "cinematic",
+      "backgroundImage": "airport",
+      "text": "Edmonton International. You've never been this far from home.",
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "type": "cinematic",
+      "backgroundImage": "airport",
+      "text": "Outside the arrivals gate, a hundred strangers move past you. Families reuniting. Lovers embracing.",
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "type": "cinematic",
+      "backgroundImage": "airport",
+      "text": "You just stand there. Breathing in a cold you've only read about.",
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "type": "cinematic",
+      "backgroundImage": "airport",
+      "text": "Your phone buzzes. Cab's 2 minutes away.",
+      "next": null
+    }
+  ]
+}

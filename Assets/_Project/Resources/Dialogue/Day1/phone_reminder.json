@@ -1,0 +1,33 @@
+{
+  "conversationId": "phone_reminder",
+  "nodes": [
+    {
+      "id": "addy1",
+      "type": "phone_message",
+      "speaker": "addy",
+      "text": "YO",
+      "next": "addy2"
+    },
+    {
+      "id": "addy2",
+      "type": "phone_message",
+      "speaker": "addy",
+      "text": "ur class starts in like 20 min bro where u at",
+      "next": "addy3"
+    },
+    {
+      "id": "addy3",
+      "type": "phone_message",
+      "speaker": "addy",
+      "text": "Bio 101, CAB room 239. just walk straight through quad, u cant miss it",
+      "next": "rahul_reply"
+    },
+    {
+      "id": "rahul_reply",
+      "type": "phone_reply",
+      "speaker": "rahul",
+      "text": "on my way 🙏",
+      "next": null
+    }
+  ]
+}

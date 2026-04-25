@@ -1,0 +1,23 @@
+{
+  "conversationId": "day2_morning",
+  "nodes": [
+    {
+      "id": "start",
+      "type": "transition",
+      "text": "*BEEP BEEP BEEP*",
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "type": "transition",
+      "text": "Five more minutes... no wait. First class. 9am. Don't be that guy.",
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "type": "transition",
+      "text": "Okay. Okay okay okay. Let's do this.",
+      "next": null
+    }
+  ]
+}

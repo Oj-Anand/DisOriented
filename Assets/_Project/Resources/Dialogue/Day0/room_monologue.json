@@ -1,0 +1,23 @@
+{
+  "conversationId": "room_monologue",
+  "nodes": [
+    {
+      "id": "start",
+      "type": "transition",
+      "text": "This is it man, my lil slice of the world.....room 1031",
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "type": "transition",
+      "text": "Three suitcases. One bed. One desk. One really terrible mattress...and a whole lot of nothing.",
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "type": "transition",
+      "text": "I got early class tomorrow, better be boring and go to bed early......unlesssss",
+      "next": null
+    }
+  ]
+}

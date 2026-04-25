@@ -1,0 +1,23 @@
+{
+  "conversationId": "arrived_at_class",
+  "nodes": [
+    {
+      "id": "start",
+      "type": "transition",
+      "text": "Made it. CAB 239.",
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "type": "transition",
+      "text": "Forty other students, all already seated, all already on their laptops. You find a spot in the back.",
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "type": "transition",
+      "text": "The prof clears her throat. 'Alright everyone, welcome to Bio 101...'",
+      "next": null
+    }
+  ]
+}

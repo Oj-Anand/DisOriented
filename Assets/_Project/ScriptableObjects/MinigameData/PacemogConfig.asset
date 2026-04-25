@@ -13,19 +13,23 @@ MonoBehaviour:
   m_Name: PacemogConfig
   m_EditorClassIdentifier: Assembly-CSharp::DisOriented.Minigames.Pacemog.RunnerConfig
   lanes:
-  - xPosition: -3
+  - xPosition: -4
     isOncoming: 1
     scoreMultiplier: 2
     laneName: Oncoming Far
-  - xPosition: -1
+  - xPosition: -2
     isOncoming: 1
     scoreMultiplier: 1.5
     laneName: Oncoming Near
-  - xPosition: 1
+  - xPosition: 0
     isOncoming: 0
     scoreMultiplier: 1
     laneName: Same Near
-  - xPosition: 3
+  - xPosition: 2
+    isOncoming: 0
+    scoreMultiplier: 1
+    laneName: Same Far
+  - xPosition: 4
     isOncoming: 0
     scoreMultiplier: 1
     laneName: Same Far
@@ -54,5 +58,5 @@ MonoBehaviour:
   pedestrianPoolSize: 20
   icePoolSize: 10
   coinPoolSize: 15
-  spawnY: 12
+  spawnY: 20
   despawnY: -8

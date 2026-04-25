@@ -1,0 +1,83 @@
+{
+  "conversationId": "closing_moment",
+  "_comment": "Branches based on identity shift from PaletteTracker and whether replied_to_sister tag is set. Your sequence manager should select the start node based on these. Default to 'start_warm' if unsure.",
+  "nodes": [
+    {
+      "id": "start_warm",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "You lie on the terrible mattress. Your stomach full of someone else's snacks.",
+      "next": "n2_warm"
+    },
+    {
+      "id": "n2_warm",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "Madison laughed at your joke. Max knows your name now. That's something.",
+      "next": "n3_warm"
+    },
+    {
+      "id": "n3_warm",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "It's not home. But tonight, for a little while, it almost felt like it.",
+      "next": null
+    },
+    {
+      "id": "start_muted",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "You lie on the terrible mattress. Staring at the ceiling.",
+      "next": "n2_muted"
+    },
+    {
+      "id": "n2_muted",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "You said some things tonight you're not sure you meant. Laughed at some jokes you didn't get.",
+      "next": "n3_muted"
+    },
+    {
+      "id": "n3_muted",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "Maybe tomorrow you'll feel more like yourself. Maybe tomorrow is a long time away.",
+      "next": null
+    },
+    {
+      "id": "start_sister",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "Your phone lights up. Didi.",
+      "next": "n2_sister"
+    },
+    {
+      "id": "n2_sister",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "'how was it?'",
+      "next": "n3_sister"
+    },
+    {
+      "id": "n3_sister",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "You think about how to answer.",
+      "next": "n4_sister"
+    },
+    {
+      "id": "n4_sister",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "'different. in a good way. i think.'",
+      "next": "n5_sister"
+    },
+    {
+      "id": "n5_sister",
+      "type": "cinematic",
+      "backgroundImage": "lounge",
+      "text": "It's not home. But tonight, for a little while, it almost felt like it.",
+      "next": null
+    }
+  ]
+}

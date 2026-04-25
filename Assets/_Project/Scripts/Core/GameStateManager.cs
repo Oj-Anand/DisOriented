@@ -65,8 +65,9 @@ namespace DisOriented.Core
                 //minigame -> main menu (save quit from pause)
                 (GameState.Minigame, GameState.MainMenu),
 
-                //Minigame results to room 
+                //Minigame and its results to room 
                 (GameState.Minigame, GameState.Room),
+                (GameState.MinigameResults, GameState.Room),
 
                 // Pause(can pause from Room or Minigame)
                 (GameState.Room,      GameState.Paused),

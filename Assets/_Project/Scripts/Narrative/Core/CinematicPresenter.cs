@@ -3,8 +3,6 @@ using UnityEngine.UI;
 using TMPro;
 using DG.Tweening;
 using DisOriented.Narrative.Core;
-using Unity.AI.Navigation;
-using UnityEngine.InputSystem;
 
 namespace DisOriented.Narrative
 {
@@ -58,7 +56,7 @@ namespace DisOriented.Narrative
         private void Update()
         {
             if (!cinematicPanel.activeSelf) return;
-            if (Mouse.current.leftButton.wasPressedThisFrame || Keyboard.current.spaceKey.wasPressedThisFrame)
+            if (UnityEngine.Input.GetMouseButtonDown(0) || UnityEngine.Input.GetKeyDown(KeyCode.Space))
             {
                 if (typewriter.IsRevealing)
                     typewriter.SkipToEnd();

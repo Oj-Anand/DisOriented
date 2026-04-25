@@ -145,8 +145,7 @@ PlayerSettings:
   visionOSBundleVersion: 1.0
   tvOSBundleVersion: 1.0
   bundleVersion: 0.1.0
-  preloadedAssets:
-  - {fileID: -944628639613478452, guid: 144760e119197514ea0f80b528f7bf12, type: 3}
+  preloadedAssets: []
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   m_HolographicPauseOnTrackingLoss: 1
@@ -838,7 +837,7 @@ PlayerSettings:
     Kepler: DOTWEEN;DOTWEEN_TEXTMESHPRO
     LinuxHeadlessSimulation: DOTWEEN;DOTWEEN_TEXTMESHPRO
     Nintendo Switch: DOTWEEN;DOTWEEN_TEXTMESHPRO
-    Nintendo Switch 2: DOTWEEN
+    Nintendo Switch 2: DOTWEEN;DOTWEEN_TEXTMESHPRO
     PS4: DOTWEEN;DOTWEEN_TEXTMESHPRO
     PS5: DOTWEEN;DOTWEEN_TEXTMESHPRO
     QNX: DOTWEEN;DOTWEEN_TEXTMESHPRO
@@ -946,7 +945,7 @@ PlayerSettings:
   qnxGraphicConfPath: 
   apiCompatibilityLevel: 6
   captureStartupLogs: {}
-  activeInputHandler: 1
+  activeInputHandler: 2
   windowsGamepadBackendHint: 0
   cloudProjectId: 6950dd03-e5d8-457f-979f-380c4f9502e0
   framebufferDepthMemorylessMode: 0

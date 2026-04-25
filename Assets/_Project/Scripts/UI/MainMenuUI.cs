@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using DisOriented.Core;
 using DisOriented.Data;
+using DisOriented.Narrative;
 
 namespace DisOriented.UI
 {
@@ -41,17 +42,14 @@ namespace DisOriented.UI
         {
             Debug.Log("[MainMenu] New Game");
 
-            //Delete old save 
+            // Reset all persistent state
             SaveManager.Instance?.DeleteSave();
             ResourceManager.Instance?.ResetAll();
             TimeManager.Instance?.ResetToStart();
+            NarrativeFlags.Reset();
 
-            //Transition from main menu to room 
-            SceneTransitionManager.Instance.LoadScene(roomScene,
-                onMidTransition: () =>
-                {
-                    GameStateManager.Instance.TransitionTo(GameState.Room);
-                }); 
+            // Hand off to arrival sequence — it will load Room when ready
+            ArrivalSequenceManager.Instance.BeginSequence();
         }
 
         private void OnContinue()

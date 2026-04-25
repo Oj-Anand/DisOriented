@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: ColourMixerConfig
   m_EditorClassIdentifier: Assembly-CSharp::DisOriented.Minigames.SocialCues.ColourMixerConfig
   encounters:
-  - characterName: Test1
+  - characterName: Madison
     characterId: test_1
-    portrait: {fileID: 21300000, guid: eff71e8b13e09a84bab6bf0e0c0d4e84, type: 3}
+    portrait: {fileID: 21300000, guid: dff2e2381cd6cb64f81bb3d90b77f265, type: 3}
     personalColour: {r: 1, g: 0.07843138, b: 0.5764706, a: 1}
     hintDialogue: My favourite movie is the barbie movie
     targetColour: {r: 1, g: 0.4117647, b: 0.7058824, a: 1}
@@ -23,9 +23,9 @@ MonoBehaviour:
     goodReaction: Yeah, you kinda get it
     okReaction: Hmm yeah......i think you're close
     poorReaction: Noo....i dont think youve seen the movie
-  - characterName: Test2
+  - characterName: Missy
     characterId: test_2
-    portrait: {fileID: 21300000, guid: 3e6b376f0cc009f408eb8d12c6a36592, type: 3}
+    portrait: {fileID: 21300000, guid: 236778de5aeec554e98d099926ffcb8c, type: 3}
     personalColour: {r: 0, g: 0.8078432, b: 0.8196079, a: 1}
     hintDialogue: Dude, you know the colour of the ocean ? like its got this natural
       glow to it man, its not quite blue its not quite green its this beautiful mix
@@ -34,9 +34,9 @@ MonoBehaviour:
     goodReaction: oh yeah, thats kinda what i was thinking
     okReaction: huh....yeah its a bit different where im from
     poorReaction: 'Nah man, have you seen an ocean before ? '
-  - characterName: Test3
+  - characterName: Max
     characterId: test_3
-    portrait: {fileID: 21300000, guid: 4843e30419ee1a042bf712a563a59675, type: 3}
+    portrait: {fileID: 21300000, guid: c0d6ace74e0bf5044b972fc25a7e505c, type: 3}
     personalColour: {r: 0.8627452, g: 0.07843138, b: 0.2352941, a: 1}
     hintDialogue: Im an early riser bro, im sunrisemaxxing, you ever seen the early
       morning sky bro ? Its like warm, and the sun looks like a giant glowing fruit
@@ -46,9 +46,9 @@ MonoBehaviour:
     goodReaction: yeah man, early worm never gets eaten by the bird you know
     okReaction: uh maybe you should sunmaxx like me, this is kinda basic
     poorReaction: dude......youve never seen the sun
-  - characterName: Test4
+  - characterName: Quinn
     characterId: test_4
-    portrait: {fileID: 21300000, guid: 3144c60cec0e2bb4b8230dfd71b7ee30, type: 3}
+    portrait: {fileID: 21300000, guid: dff2e2381cd6cb64f81bb3d90b77f265, type: 3}
     personalColour: {r: 0.3137255, g: 0.62352943, b: 0.2627451, a: 0}
     hintDialogue: 'Yeah, im a granola girl, i love nature, i love being outside,
       i love the colour of the fresh spring grass....... '
